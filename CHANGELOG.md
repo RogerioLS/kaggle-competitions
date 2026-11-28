@@ -28,7 +28,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: Merge branch 'main' into feat/task-18-v15-mount-compliance-and-push
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-18:#62] record official v15.0 kaggle submission #58953111
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-19:#64] record official submission #59005432 and v16 lineup status
 - **02_kaggle-name-that-llm**: ✨ feat(v16-lineup): [TASK-19:#64] implement the model lineup architecture with guarded fable return, sibling odds and pb115
 - **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-21] scaffold 82-ancilla combinatorial synthesis for legacy batches
