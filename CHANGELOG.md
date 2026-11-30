@@ -29,7 +29,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v17-lineup): [TASK-20:#67] implement calibrated lineup with non-destructive sibling odds, proprietary specialist and pb115 max-throughput
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-22:#57] harden SOTA artifact discovery path in GPU notebook
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-22:#57] add deterministic synthesis and packaging notebook on GPU
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(scaffold): [TASK-22:#57] create issue file for invsqrt 36-qubit liveness compression
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-21:#55] add full batch packaging and verification pipeline
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-21:#55] add GPU candidate pool and synthesis cells
 - **02_kaggle-name-that-llm**: Merge branch 'main' into feat/task-18-v15-mount-compliance-and-push
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-18:#62] record official v15.0 kaggle submission #58953111
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-19:#64] record official submission #59005432 and v16 lineup status
