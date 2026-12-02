@@ -30,7 +30,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v18-gold): [TASK-21:#70] build V18.0 Gold Attack on V15.0 0.702 base with Sibling Odds and Kimi-K3 Calibrator
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-20:#67] record official Kaggle submission 59174462
+- **02_kaggle-name-that-llm**: 🐛 fix(v17-lineup): [TASK-20:#67] pin GLM mirror datasets to version 1 for competition submission
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-23:#60] add deterministic v43 chemistry generator script
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(scaffold): [TASK-23:#60] create issue and branch for DF-THC v43 Top 100 entry
 - **02_kaggle-name-that-llm**: ✨ feat(v17-lineup): [TASK-20:#67] implement calibrated lineup with non-destructive sibling odds, proprietary specialist and pb115 max-throughput
 - **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-22:#57] harden SOTA artifact discovery path in GPU notebook
 - **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-22:#57] add deterministic synthesis and packaging notebook on GPU
