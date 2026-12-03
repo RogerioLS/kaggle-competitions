@@ -7,3 +7,6 @@
 [submodule "03_kaggle-quantum-circuit-compilation"]
 	path = 03_kaggle-quantum-circuit-compilation
 	url = https://github.com/RogerioLS/kaggle-quantum-circuit-compilation.git
+[submodule "04_kaggle-generalist-gaming-agent"]
+	path = 04_kaggle-generalist-gaming-agent
+	url = https://github.com/RogerioLS/kaggle-generalist-gaming-agent.git
