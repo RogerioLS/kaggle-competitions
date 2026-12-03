@@ -31,7 +31,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v18-gold): [TASK-21:#70] remove noisy sibling_odds and add online Char-TFIDF residual head (v18.1)
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] record v18.0 submission 59214788 (0.691) and root-cause diagnosis
 - **02_kaggle-name-that-llm**: ✨ feat(v18-gold): [TASK-21:#70] build V18.0 Gold Attack on V15.0 0.702 base with Sibling Odds and Kimi-K3 Calibrator
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-20:#67] record official Kaggle submission 59174462
 - **02_kaggle-name-that-llm**: 🐛 fix(v17-lineup): [TASK-20:#67] pin GLM mirror datasets to version 1 for competition submission
