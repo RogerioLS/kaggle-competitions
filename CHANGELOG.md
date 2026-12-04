@@ -32,7 +32,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **01_kaggle-gemma4-developer-agent**: Merge feat/register-04-kaggle-generalist-gaming-agent
+- **01_kaggle-gemma4-developer-agent**: ✨ feat(hub): [INFRA] auto-register 04_kaggle-generalist-gaming-agent submodule
+- **02_kaggle-name-that-llm**: ✨ feat(v18-gold): [TASK-21:#70] wire Wave7 multi-depth stage and Claude/Gemini/GPT Char-TFIDF sibling expert (v18.3)
+- **03_kaggle-quantum-circuit-compilation**: 📝 docs(task-32): [TASK-32:#80] record DF-THC (R=9, B=110) GPU floor and DQI 900Q audit
+- **03_kaggle-quantum-circuit-compilation**: 📝 docs(task-26): [TASK-26:#68] document dfthcsos C=45 GPU and invsqrt 36Q peephole audits
+- **04_kaggle-generalist-gaming-agent**: 📝 docs(research): [TASK-03] document LB 0.388 coach-fast-actor benchmark
+- **04_kaggle-generalist-gaming-agent**: 🔧 chore(repo): [TASK-02] rebrand repo and ingest generalist-gaming-agent data
 - **02_kaggle-name-that-llm**: ✨ feat(v18-gold): [TASK-21:#70] remove noisy sibling_odds and add online Char-TFIDF residual head (v18.1)
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] record v18.0 submission 59214788 (0.691) and root-cause diagnosis
 - **02_kaggle-name-that-llm**: ✨ feat(v18-gold): [TASK-21:#70] build V18.0 Gold Attack on V15.0 0.702 base with Sibling Odds and Kimi-K3 Calibrator
