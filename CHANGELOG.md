@@ -33,7 +33,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] add PB115 hybrid, residual sibling gating, and hard invariants (v19.0)
+- **03_kaggle-quantum-circuit-compilation**: 📝 docs(task-34): [TASK-34:#84] record DF-THC R=8 C=46/47 GPU floor and invsqrt SAT audit
+- **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-33:#82] promote v2.5 (33.62344 LB) and benchmark R=8, B=127 (25.7 mHa)
+- **04_kaggle-generalist-gaming-agent**: ✨ feat(agent): [TASK-05:#13] add per-genre policy router and wire FastActorAgent
+- **04_kaggle-generalist-gaming-agent**: ✨ feat(agent): [TASK-04:#11] implement FastActorAgent with unit tests
+- **04_kaggle-generalist-gaming-agent**: ✨ feat(agent): [TASK-04:#11] add lightweight vision primitives with unit tests
+- **04_kaggle-generalist-gaming-agent**: ✨ feat(agent): [TASK-04:#11] add EpisodeTracker and LatencyBudget with unit tests
 - **01_kaggle-gemma4-developer-agent**: Merge feat/register-04-kaggle-generalist-gaming-agent
 - **01_kaggle-gemma4-developer-agent**: ✨ feat(hub): [INFRA] auto-register 04_kaggle-generalist-gaming-agent submodule
 - **02_kaggle-name-that-llm**: ✨ feat(v18-gold): [TASK-21:#70] wire Wave7 multi-depth stage and Claude/Gemini/GPT Char-TFIDF sibling expert (v18.3)
