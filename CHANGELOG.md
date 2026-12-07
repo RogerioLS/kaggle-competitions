@@ -34,7 +34,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] add 54-feat conditional_glm_vote and Claude Char-TFIDF sibling expert (v19.1)
+- **03_kaggle-quantum-circuit-compilation**: Promote v2.6 (238-CCX loader 11 + DQI 0af13d33) and audit algo bounds
+- **03_kaggle-quantum-circuit-compilation**: Merge branch 'main' into feat/task-37-invsqrt-dqi-compression-audit
+- **04_kaggle-generalist-gaming-agent**: ✨ feat(agent): [TASK-06:#17] add ThinkingCoach interface with unit tests
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] add PB115 hybrid, residual sibling gating, and hard invariants (v19.0)
 - **03_kaggle-quantum-circuit-compilation**: 📝 docs(task-34): [TASK-34:#84] record DF-THC R=8 C=46/47 GPU floor and invsqrt SAT audit
 - **03_kaggle-quantum-circuit-compilation**: ✨ feat(dfthcsos): [TASK-33:#82] promote v2.5 (33.62344 LB) and benchmark R=8, B=127 (25.7 mHa)
