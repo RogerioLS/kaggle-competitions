@@ -35,7 +35,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v20-trainer): [TASK-21:#70] add offline DeBERTa-v3-Large multi-depth sibling trainer kernel
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] add 54-feat conditional_glm_vote and Claude Char-TFIDF sibling expert (v19.1)
 - **03_kaggle-quantum-circuit-compilation**: Promote v2.6 (238-CCX loader 11 + DQI 0af13d33) and audit algo bounds
 - **03_kaggle-quantum-circuit-compilation**: Merge branch 'main' into feat/task-37-invsqrt-dqi-compression-audit
