@@ -37,7 +37,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **03_kaggle-quantum-circuit-compilation**: Prove UNSAT<=48 on heavy batches via CryptoMiniSat on Kaggle
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] integrate 5-fold DeBERTa-v3-Large multi-depth sibling specialist (v19.2)
 - **04_kaggle-generalist-gaming-agent**: Add ActionEffectMemory, gga Action return, and 9x vision speedup
 - **02_kaggle-name-that-llm**: ✨ feat(v20-trainer): [TASK-21:#70] add offline DeBERTa-v3-Large multi-depth sibling trainer kernel
