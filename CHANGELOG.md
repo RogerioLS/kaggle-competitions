@@ -39,7 +39,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v21-trainer): [TASK-21:#70] add balanced 18-class Qwen3-4B multi-depth open-pool trainer
+- **02_kaggle-name-that-llm**: ✨ feat(v19-oof): [TASK-21:#70] add Stage-1 OOF extractor kernel for exact local 2,699-row CV
+- **03_kaggle-quantum-circuit-compilation**: Log Kaggle (U, W, H2_I) QAT/STE and 3-constraint KKT findings
+- **03_kaggle-quantum-circuit-compilation**: Log dqi BM GF(2^12) benchmark and 106-word space bound
+- **03_kaggle-quantum-circuit-compilation**: Log dqi 900Q MBUC and in-place S0..S69 architecture audit
+- **03_kaggle-quantum-circuit-compilation**: Log joint GPU Q_full synthesis floor on heavy dfthcsos batches
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] add blind transductive prompt-cluster centering (v19.3)
 - **03_kaggle-quantum-circuit-compilation**: Log multi-test first-principles bounds and novel dfthcsos monomials
 - **03_kaggle-quantum-circuit-compilation**: Prove UNSAT<=48 on heavy batches via CryptoMiniSat on Kaggle
