@@ -40,7 +40,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] expand Stage-2 PB-115 max-cover from 0.40 to 0.75 (v19.4)
 - **02_kaggle-name-that-llm**: ✨ feat(v21-trainer): [TASK-21:#70] add balanced 18-class Qwen3-4B multi-depth open-pool trainer
 - **02_kaggle-name-that-llm**: ✨ feat(v19-oof): [TASK-21:#70] add Stage-1 OOF extractor kernel for exact local 2,699-row CV
 - **03_kaggle-quantum-circuit-compilation**: Log Kaggle (U, W, H2_I) QAT/STE and 3-constraint KKT findings
