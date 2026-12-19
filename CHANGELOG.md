@@ -42,7 +42,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] test Stage-2 --hybrid-alpha 0.60 on v19.0 base (v19.5c)
+- **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] isolate conditional_glm_vote on v19.0 base (v19.5b)
+- **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] boost Stage-1 gsq_share=0.08 and native_share=0.65 (v19.5a)
 - **04_kaggle-generalist-gaming-agent**: Add draw_coordinate_grid and document Turn Mode ablation
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] expand Stage-2 PB-115 max-cover from 0.40 to 0.75 (v19.4)
 - **02_kaggle-name-that-llm**: ✨ feat(v21-trainer): [TASK-21:#70] add balanced 18-class Qwen3-4B multi-depth open-pool trainer
