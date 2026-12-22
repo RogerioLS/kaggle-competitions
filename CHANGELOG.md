@@ -43,7 +43,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v20.0 Apex 0.754+ submission pending on Kaggle
+- **02_kaggle-name-that-llm**: ✨ feat(v20-apex): [TASK-21:#70] build audited v20.0 0.754+ stack (Kimi-K3 INT3, GLM-5.3 INT4, 27B NF4, ATLAS)
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v19.5c submission pending on Kaggle
+- **03_kaggle-quantum-circuit-compilation**: Add 42-CCX BilinearCrtField12, F_20 proof and F_bl GPU kernel
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] test Stage-2 --hybrid-alpha 0.60 on v19.0 base (v19.5c)
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] isolate conditional_glm_vote on v19.0 base (v19.5b)
 - **02_kaggle-name-that-llm**: ✨ feat(v19-apex): [TASK-21:#70] boost Stage-1 gsq_share=0.08 and native_share=0.65 (v19.5a)
