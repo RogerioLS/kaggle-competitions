@@ -44,7 +44,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v20.2 cross_review V3 submission pending on Kaggle
+- **02_kaggle-name-that-llm**: ✨ feat(v20-apex): [TASK-21:#70] port cross_review V3 onto 0.744 base (v20.2) and log v20.1 0.744
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v20.1 Apex 0.744+ submission pending on Kaggle
+- **02_kaggle-name-that-llm**: ✨ feat(v20-apex): [TASK-21:#70] switch to lighter 0.744 stack without 27B NF4 to fix 9h timeout (v20.1)
+- **03_kaggle-quantum-circuit-compilation**: Record F_bl homotopy v2/v3 (96.7%) and push v4 (k=11..14)
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v20.0 Apex 0.754+ submission pending on Kaggle
 - **02_kaggle-name-that-llm**: ✨ feat(v20-apex): [TASK-21:#70] build audited v20.0 0.754+ stack (Kimi-K3 INT3, GLM-5.3 INT4, 27B NF4, ATLAS)
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v19.5c submission pending on Kaggle
