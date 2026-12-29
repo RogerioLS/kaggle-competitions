@@ -45,7 +45,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v21.0 0.780 stack submission pending on Kaggle
+- **02_kaggle-name-that-llm**: ✨ feat(v21-apex): [TASK-21:#70] build audited v21.0 0.780 stack (4 Equal Bi-Cluster Readers + Fast Kimi)
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v20.2 cross_review V3 submission pending on Kaggle
 - **02_kaggle-name-that-llm**: ✨ feat(v20-apex): [TASK-21:#70] port cross_review V3 onto 0.744 base (v20.2) and log v20.1 0.744
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v20.1 Apex 0.744+ submission pending on Kaggle
