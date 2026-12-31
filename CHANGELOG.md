@@ -46,7 +46,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
 ### Added
+- **02_kaggle-name-that-llm**: ✨ feat(v22-apex): [TASK-22] build audited v22.0 0.785 stack and document v19-v22 journey
+- **03_kaggle-quantum-circuit-compilation**: Add all-75-col T4 F_bl v1/v2 (97.6%), invsqrt liveness and dqi RS(63,10) proof
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v21.0 0.780 stack submission pending on Kaggle
 - **02_kaggle-name-that-llm**: ✨ feat(v21-apex): [TASK-21:#70] build audited v21.0 0.780 stack (4 Equal Bi-Cluster Readers + Fast Kimi)
 - **02_kaggle-name-that-llm**: 📝 docs(status): [TASK-21:#70] log v20.2 cross_review V3 submission pending on Kaggle
